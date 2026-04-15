@@ -90,7 +90,7 @@ module "ecr_creation" {
 #   container_cpu               = 1024
 #   container_memory            = 2048
 #   ecs_environment = {
-#     BOT_TOKEN = "***REMOVED***"
+#     BOT_TOKEN = var.bot_token
 #   }
 # }
 
